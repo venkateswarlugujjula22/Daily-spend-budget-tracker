@@ -1,0 +1,9 @@
+{
+  "name": "Daily Spend – AI-Powered Personal Finance",
+  "short_name": "Daily Spend",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#6366f1",
+  "description": "AI-powered personal finance, expense, budget, and goal management system."
+}
