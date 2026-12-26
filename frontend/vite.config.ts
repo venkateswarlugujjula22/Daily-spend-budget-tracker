@@ -11,4 +11,7 @@ export default defineConfig({
       '/uploads': 'http://localhost:5000',
     },
   },
+  preview: {
+    allowedHosts: ['daily-spend-budget-tracker-1.onrender.com', '.onrender.com'],
+  },
 });
