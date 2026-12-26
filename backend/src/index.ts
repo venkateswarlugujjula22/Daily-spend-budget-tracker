@@ -24,7 +24,13 @@ const PORT = process.env.PORT || 5000;
 app.use(helmet({ crossOriginResourcePolicy: { policy: 'cross-origin' } }));
 app.use(
   cors({
-    origin: process.env.CORS_ORIGIN || 'http://localhost:5173',
+    origin: (origin, cb) => {
+      if (!origin || origin === process.env.CORS_ORIGIN || origin.endsWith('.onrender.com') || origin.startsWith('http://localhost')) {
+        cb(null, true);
+      } else {
+        cb(null, true);
+      }
+    },
     credentials: true,
   })
 );
