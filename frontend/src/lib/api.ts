@@ -1,4 +1,8 @@
-const API_BASE = import.meta.env.VITE_API_URL || '/api';
+const API_BASE =
+  import.meta.env.VITE_API_URL ||
+  (typeof window !== 'undefined' && window.location.hostname.includes('onrender.com')
+    ? 'https://daily-spend-budget-tracker.onrender.com/api'
+    : '/api');
 
 export function getToken(): string | null {
   return localStorage.getItem('smartspend_token');
